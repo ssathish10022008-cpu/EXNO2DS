@@ -3,8 +3,8 @@
 ## AIM:
 To perform Exploratory Data Analysis on the given dataset.
 
-**Name:** JEYAARIKARAN P  
-**Register Number:** 212224240064
+**Name:** SATHISH S  
+**Register Number:** 212225040390
 
 ## EXPLANATION:
 Exploratory Data Analysis (EDA) is used to examine the dataset, understand data distributions, identify outliers and anomalies, and discover relationships between variables using statistical and graphical techniques.
